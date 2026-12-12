@@ -1,0 +1,134 @@
+{
+  "shape": [
+    6500,
+    10
+  ],
+  "dtypes": {
+    "Patient_ID": "str",
+    "Age": "int64",
+    "Gender": "str",
+    "Heart_Rate_bpm": "int64",
+    "SpO2_percent": "float64",
+    "Body_Temperature_C": "float64",
+    "ECG_RR_Interval_ms": "int64",
+    "Respiration_Rate_bpm": "int64",
+    "Systolic_BP_mmHg": "int64",
+    "Diastolic_BP_mmHg": "int64"
+  },
+  "missing_values": {
+    "Patient_ID": 0,
+    "Age": 0,
+    "Gender": 0,
+    "Heart_Rate_bpm": 0,
+    "SpO2_percent": 0,
+    "Body_Temperature_C": 0,
+    "ECG_RR_Interval_ms": 0,
+    "Respiration_Rate_bpm": 0,
+    "Systolic_BP_mmHg": 0,
+    "Diastolic_BP_mmHg": 0
+  },
+  "duplicate_rows": 0,
+  "unique_patient_ids": 6500,
+  "rows_per_patient_max": 1,
+  "temporal_columns": [],
+  "has_target_column": false,
+  "max_abs_pairwise_correlation": 0.03277890811667832,
+  "hr_vs_60000_over_RR_correlation": 0.012838554637828322,
+  "rows_systolic_not_above_diastolic": 292,
+  "cleaning_report": {
+    "rows_raw": 6500,
+    "removed_missing_or_non_numeric": 0,
+    "removed_unknown_gender": 0,
+    "removed_duplicates": 0,
+    "removed_systolic_not_above_diastolic": 292,
+    "removed_outside_valid_ranges": 0,
+    "rows_clean": 6208
+  },
+  "describe": {
+    "count": {
+      "Age": 6500.0,
+      "Heart_Rate_bpm": 6500.0,
+      "SpO2_percent": 6500.0,
+      "Body_Temperature_C": 6500.0,
+      "ECG_RR_Interval_ms": 6500.0,
+      "Respiration_Rate_bpm": 6500.0,
+      "Systolic_BP_mmHg": 6500.0,
+      "Diastolic_BP_mmHg": 6500.0
+    },
+    "mean": {
+      "Age": 51.0396923077,
+      "Heart_Rate_bpm": 89.396,
+      "SpO2_percent": 92.4481384615,
+      "Body_Temperature_C": 37.5159353846,
+      "ECG_RR_Interval_ms": 845.0612307692,
+      "Respiration_Rate_bpm": 18.3836923077,
+      "Systolic_BP_mmHg": 134.348,
+      "Diastolic_BP_mmHg": 84.2583076923
+    },
+    "std": {
+      "Age": 19.2855054783,
+      "Heart_Rate_bpm": 23.0157819507,
+      "SpO2_percent": 4.3175714131,
+      "Body_Temperature_C": 1.1557980714,
+      "ECG_RR_Interval_ms": 201.0703477794,
+      "Respiration_Rate_bpm": 5.166367013,
+      "Systolic_BP_mmHg": 26.2002444992,
+      "Diastolic_BP_mmHg": 14.3953332556
+    },
+    "min": {
+      "Age": 18.0,
+      "Heart_Rate_bpm": 50.0,
+      "SpO2_percent": 85.0,
+      "Body_Temperature_C": 35.5,
+      "ECG_RR_Interval_ms": 500.0,
+      "Respiration_Rate_bpm": 10.0,
+      "Systolic_BP_mmHg": 90.0,
+      "Diastolic_BP_mmHg": 60.0
+    },
+    "25%": {
+      "Age": 34.0,
+      "Heart_Rate_bpm": 69.0,
+      "SpO2_percent": 88.7,
+      "Body_Temperature_C": 36.52,
+      "ECG_RR_Interval_ms": 672.0,
+      "Respiration_Rate_bpm": 14.0,
+      "Systolic_BP_mmHg": 111.0,
+      "Diastolic_BP_mmHg": 72.0
+    },
+    "50%": {
+      "Age": 51.0,
+      "Heart_Rate_bpm": 89.0,
+      "SpO2_percent": 92.4,
+      "Body_Temperature_C": 37.52,
+      "ECG_RR_Interval_ms": 842.0,
+      "Respiration_Rate_bpm": 18.0,
+      "Systolic_BP_mmHg": 134.0,
+      "Diastolic_BP_mmHg": 84.0
+    },
+    "75%": {
+      "Age": 68.0,
+      "Heart_Rate_bpm": 109.0,
+      "SpO2_percent": 96.1,
+      "Body_Temperature_C": 38.52,
+      "ECG_RR_Interval_ms": 1019.0,
+      "Respiration_Rate_bpm": 23.0,
+      "Systolic_BP_mmHg": 157.0,
+      "Diastolic_BP_mmHg": 97.0
+    },
+    "max": {
+      "Age": 84.0,
+      "Heart_Rate_bpm": 129.0,
+      "SpO2_percent": 100.0,
+      "Body_Temperature_C": 39.5,
+      "ECG_RR_Interval_ms": 1199.0,
+      "Respiration_Rate_bpm": 27.0,
+      "Systolic_BP_mmHg": 179.0,
+      "Diastolic_BP_mmHg": 109.0
+    }
+  },
+  "rule_derived_class_distribution": {
+    "Low": 2198,
+    "Medium": 2864,
+    "High": 1146
+  }
+}

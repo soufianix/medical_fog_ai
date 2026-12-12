@@ -1,0 +1,95 @@
+{
+  "rf": {
+    "train": {
+      "accuracy": 0.9884925201380897,
+      "precision_macro": 0.9859520620604655,
+      "recall_macro": 0.9913875908408433,
+      "f1_macro": 0.9885604738621363,
+      "f1_weighted": 0.9884819989332008
+    },
+    "val": {
+      "accuracy": 0.9473684210526315,
+      "precision_macro": 0.9417804823078657,
+      "recall_macro": 0.9484568403173054,
+      "f1_macro": 0.9446710823400982,
+      "f1_weighted": 0.9471664424216539
+    },
+    "test": {
+      "accuracy": 0.9377682403433476,
+      "precision_macro": 0.9296924808859482,
+      "recall_macro": 0.9436340145642471,
+      "f1_macro": 0.9356224586095983,
+      "f1_weighted": 0.9375092041275437
+    },
+    "test_per_class": {
+      "Low": {
+        "precision": 0.9261363636363636,
+        "recall": 0.9878787878787879,
+        "f1-score": 0.9560117302052786,
+        "support": 330.0
+      },
+      "Medium": {
+        "precision": 0.9673366834170855,
+        "recall": 0.8953488372093024,
+        "f1-score": 0.9299516908212561,
+        "support": 430.0
+      },
+      "High": {
+        "precision": 0.8956043956043956,
+        "recall": 0.9476744186046512,
+        "f1-score": 0.9209039548022598,
+        "support": 172.0
+      }
+    },
+    "test_confusion_matrix": [
+      [
+        326,
+        4,
+        0
+      ],
+      [
+        26,
+        385,
+        19
+      ],
+      [
+        0,
+        9,
+        163
+      ]
+    ],
+    "test_high_risk_safety": {
+      "high_true_total": 172,
+      "high_recall": 0.9476744186046512,
+      "high_missed_as_low": 0,
+      "high_missed_as_medium": 9,
+      "note": "High->Low is the most dangerous error type."
+    },
+    "feature_importance": {
+      "Age": 0.009417279726888744,
+      "Gender": 0.001841226931291187,
+      "Heart_Rate_bpm": 0.10706204456788229,
+      "SpO2_percent": 0.36511486345976213,
+      "Body_Temperature_C": 0.12353127638819197,
+      "Respiration_Rate_bpm": 0.2684098274632258,
+      "Systolic_BP_mmHg": 0.11657069791315776,
+      "Diastolic_BP_mmHg": 0.008052783549600071
+    }
+  },
+  "baseline_decision_tree": {
+    "val": {
+      "accuracy": 0.9194414607948442,
+      "precision_macro": 0.911761563599799,
+      "recall_macro": 0.913157514320305,
+      "f1_macro": 0.9122205689547119,
+      "f1_weighted": 0.9190535621877134
+    },
+    "test": {
+      "accuracy": 0.907725321888412,
+      "precision_macro": 0.8950921192671851,
+      "recall_macro": 0.9156330749354006,
+      "f1_macro": 0.9036757569173307,
+      "f1_weighted": 0.9074715548315864
+    }
+  }
+}

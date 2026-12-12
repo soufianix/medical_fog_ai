@@ -1,0 +1,150 @@
+{
+  "project": "Real-Time Medical Monitoring Using Fog Computing and AI",
+  "model_type": "RandomForestClassifier (scikit-learn)",
+  "model_file": "rf_model.joblib",
+  "baseline_file": "baseline_decision_tree.joblib",
+  "features": [
+    "Age",
+    "Gender",
+    "Heart_Rate_bpm",
+    "SpO2_percent",
+    "Body_Temperature_C",
+    "Respiration_Rate_bpm",
+    "Systolic_BP_mmHg",
+    "Diastolic_BP_mmHg"
+  ],
+  "gender_map": {
+    "female": 0,
+    "male": 1
+  },
+  "message_fields": {
+    "Age": "age",
+    "Gender": "gender",
+    "Heart_Rate_bpm": "heart_rate",
+    "SpO2_percent": "spo2",
+    "Body_Temperature_C": "temperature",
+    "Respiration_Rate_bpm": "resp_rate",
+    "Systolic_BP_mmHg": "systolic_bp",
+    "Diastolic_BP_mmHg": "diastolic_bp"
+  },
+  "valid_ranges": {
+    "Age": [
+      0,
+      120
+    ],
+    "Heart_Rate_bpm": [
+      20,
+      250
+    ],
+    "SpO2_percent": [
+      50,
+      100
+    ],
+    "Body_Temperature_C": [
+      30,
+      45
+    ],
+    "Respiration_Rate_bpm": [
+      4,
+      60
+    ],
+    "Systolic_BP_mmHg": [
+      50,
+      300
+    ],
+    "Diastolic_BP_mmHg": [
+      20,
+      200
+    ]
+  },
+  "training_ranges": {
+    "Age": [
+      18.0,
+      84.0
+    ],
+    "Gender": [
+      0.0,
+      1.0
+    ],
+    "Heart_Rate_bpm": [
+      50.0,
+      129.0
+    ],
+    "SpO2_percent": [
+      85.0,
+      100.0
+    ],
+    "Body_Temperature_C": [
+      35.5,
+      39.5
+    ],
+    "Respiration_Rate_bpm": [
+      10.0,
+      27.0
+    ],
+    "Systolic_BP_mmHg": [
+      90.0,
+      179.0
+    ],
+    "Diastolic_BP_mmHg": [
+      60.0,
+      109.0
+    ]
+  },
+  "class_names": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "class_to_id": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2
+  },
+  "sequence_length": 1,
+  "sequence_note": "Tabular model: one valid reading -> one prediction. No time window is used because the training data has no temporal dimension.",
+  "scaler": "none (tree-based model is invariant to feature scaling)",
+  "excluded_columns": [
+    "Patient_ID",
+    "ECG_RR_Interval_ms"
+  ],
+  "label_source": "Rule-derived (simplified NEWS2) - see training/labeling.py. NOT clinician-annotated.",
+  "model_params": {
+    "n_estimators": 50,
+    "max_depth": 10,
+    "min_samples_leaf": 3,
+    "max_features": 0.75,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "data_cleaning": {
+    "rows_raw": 6500,
+    "removed_missing_or_non_numeric": 0,
+    "removed_unknown_gender": 0,
+    "removed_duplicates": 0,
+    "removed_systolic_not_above_diastolic": 292,
+    "removed_outside_valid_ranges": 0,
+    "rows_clean": 6208
+  },
+  "class_distribution": {
+    "Low": 2198,
+    "Medium": 2864,
+    "High": 1146
+  },
+  "split_sizes": {
+    "train": 4345,
+    "val": 931,
+    "test": 932
+  },
+  "validation_metrics": {
+    "accuracy": 0.9473684210526315,
+    "f1_macro": 0.9446710823400982,
+    "recall_high": 0.936046511627907,
+    "oob_accuracy": 0.9436133486766398
+  },
+  "created_utc": "2026-12-11T11:57:57+00:00",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "python_version": "3.12.3",
+  "disclaimer": "Research prototype trained on synthetic data with rule-derived labels. Not medically validated. Not for clinical use."
+}

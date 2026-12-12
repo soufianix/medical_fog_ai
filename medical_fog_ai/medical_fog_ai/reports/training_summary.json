@@ -1,0 +1,18 @@
+{
+  "selected": {
+    "n_estimators": 50,
+    "max_depth": 10,
+    "min_samples_leaf": 3,
+    "max_features": "0.75",
+    "train_acc": 0.9884925201380897,
+    "val_acc": 0.9473684210526315,
+    "train_f1_macro": 0.9885604738621363,
+    "val_f1_macro": 0.9446710823400982,
+    "val_recall_high": 0.936046511627907,
+    "oob_acc": 0.9436133486766398,
+    "total_nodes": 15278
+  },
+  "overfitting_gap_train_minus_val_acc": 0.04112409908545822,
+  "baseline_decision_tree_val_acc": 0.9194414607948442,
+  "baseline_decision_tree_val_f1_macro": 0.9122205689547119
+}

@@ -1,0 +1,52 @@
+{
+  "host": "vm",
+  "device": "unknown",
+  "machine": "x86_64",
+  "python": "3.12.3",
+  "scikit_learn": "1.9.1",
+  "cpu_count": 1,
+  "n_predictions": 2000,
+  "models": {
+    "random_forest": {
+      "file": "rf_model.joblib",
+      "size_kb": 352.7,
+      "load_time_ms": 105.1,
+      "ram_increase_mb_after_load": 19.58,
+      "single_row_predict_proba": {
+        "mean_ms": 2.4553,
+        "median_ms": 2.3572,
+        "p95_ms": 3.1852,
+        "p99_ms": 3.8923,
+        "max_ms": 5.2509
+      },
+      "cpu_time_per_prediction_ms": 2.4364,
+      "process_cpu_utilisation_percent_of_one_core": 99.1,
+      "system_cpu_percent_during_loop": 100.0,
+      "batch_1000_rows_ms": 5.23
+    },
+    "decision_tree_baseline": {
+      "file": "baseline_decision_tree.joblib",
+      "size_kb": 8.5,
+      "load_time_ms": 0.8,
+      "ram_increase_mb_after_load": 0.0,
+      "single_row_predict_proba": {
+        "mean_ms": 0.0723,
+        "median_ms": 0.0649,
+        "p95_ms": 0.0966,
+        "p99_ms": 0.1263,
+        "max_ms": 2.8844
+      },
+      "cpu_time_per_prediction_ms": 0.0723,
+      "process_cpu_utilisation_percent_of_one_core": 98.6,
+      "system_cpu_percent_during_loop": 100.0,
+      "batch_1000_rows_ms": 0.15
+    }
+  },
+  "full_pipeline_validate_plus_predict": {
+    "mean_ms": 2.4715,
+    "median_ms": 2.3527,
+    "p95_ms": 3.2679,
+    "p99_ms": 4.1716,
+    "max_ms": 8.043
+  }
+}

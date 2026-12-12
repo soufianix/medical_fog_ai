@@ -1,0 +1,42 @@
+{
+  "_comment": "Edit 'mqtt', 'patients' and (optionally) 'cloud' for your deployment. Keys starting with '_' are ignored.",
+  "mqtt": {
+    "host": "localhost",
+    "port": 1883,
+    "username": null,
+    "password": null,
+    "tls": false,
+    "keepalive": 30,
+    "qos": 1
+  },
+  "topics": {
+    "vitals": "medical/patients/{patient_id}/vitals",
+    "prediction": "medical/patients/{patient_id}/prediction",
+    "rejected": "medical/patients/{patient_id}/rejected",
+    "status": "medical/fog/node{node_id}/status"
+  },
+  "nodes": {
+    "1": { "patients": ["P1", "P2"] },
+    "2": { "patients": ["P3", "P4"] }
+  },
+  "patients": {
+    "_comment": "Static values the ESP32 does not measure. Set real values, or send 'age' and 'gender' in every MQTT message (message values take precedence). null = missing -> readings are rejected.",
+    "P1": { "age": null, "gender": null },
+    "P2": { "age": null, "gender": null },
+    "P3": { "age": null, "gender": null },
+    "P4": { "age": null, "gender": null }
+  },
+  "history_size": 50,
+  "stats_interval_s": 60,
+  "cloud": {
+    "enabled": false,
+    "host": "your-cloud-broker.example.com",
+    "port": 8883,
+    "tls": true,
+    "username": null,
+    "password": null,
+    "topic_prefix": "cloud/medical",
+    "flush_interval_s": 10,
+    "max_queue": 10000
+  }
+}

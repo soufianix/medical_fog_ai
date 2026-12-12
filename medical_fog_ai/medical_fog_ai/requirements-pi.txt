@@ -1,0 +1,6 @@
+# Raspberry Pi runtime (inference only - no pandas/matplotlib needed)
+numpy
+scikit-learn==1.9.1     # must equal the training version, see README "Version compatibility"
+joblib>=1.3
+paho-mqtt>=2.0,<3
+psutil>=5.9             # only for tests/benchmark.py
